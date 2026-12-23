@@ -4,7 +4,7 @@ on:
   push:
     branches: [main]
     paths:
-      - 'site/**'
+      - 'ifa-devocional/site/**'
       - '.github/workflows/pages.yml'
   workflow_dispatch:
 
