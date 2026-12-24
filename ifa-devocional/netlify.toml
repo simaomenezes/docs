@@ -1,0 +1,7 @@
+[build]
+  publish = "ifa-devocional/site"
+
+[[redirects]]
+  from = "/*"
+  to = "/ifa-devocional/site/index.html"
+  status = 200
